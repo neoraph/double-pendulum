@@ -1,2 +1,8 @@
 build_native/
 build_web/
+
+.DS_Store
+build/
+*.o
+*.out
+*.swp
